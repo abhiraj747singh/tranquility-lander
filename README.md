@@ -49,7 +49,3 @@ Touch down with:
 ## Tech
 
 Three.js · WebGL · vanilla JavaScript
-
-## License
-
-MIT
